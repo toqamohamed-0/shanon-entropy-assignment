@@ -1,3 +1,4 @@
+
 #include "detector.h"
 
 #include <dirent.h>
@@ -134,3 +135,5 @@ size_t scan_dir(const char *dir, double threshold,
     closedir(d);
     return count;
 }
+
+
